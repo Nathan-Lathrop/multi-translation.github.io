@@ -302,23 +302,30 @@ form.onsubmit = async (event) => {
 
 async function initialize() {
     count.max = MAX_STEPS;
+
     count.value = Math.max(
         1,
         Math.min(MAX_STEPS, Number(count.value) || 1)
     );
 
+    // Render the language chain immediately on page load.
+    sync();
+
     if (API_URL.includes("YOUR-CLOUD-RUN-URL")) {
-        sync();
         console.warn("Set API_URL in js/app.js to your Cloud Run URL.");
         return;
     }
 
     try {
+        // Load supported languages from the backend.
         await loadLanguages();
+
+        // Refresh the dropdowns with the supported languages.
         sync();
+
     } catch (error) {
         console.error("Could not load supported languages:", error);
-        sync();
+
         alert(
             "Could not load the Google Translate language list.\n\n" +
             error.message
