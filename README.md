@@ -11,12 +11,6 @@ Indy-2 is a web-based prototype that explores how the meaning of an English sent
 - **Semester:** Fall 2026
 - **Team:** Nathan Lathrop and Coy Korak
 
-## Live Demo
-
-- **Website:** https://nathan-lathrop.github.io/multi-translation.github.io/
-
-> The project is a capstone prototype. Similarity and meaning-loss metrics are estimates produced by a pretrained model, not a definitive human evaluation of linguistic meaning.
-
 ## Features
 
 - Enter an English sentence to analyze.
@@ -140,8 +134,6 @@ For local development or reproducing the deployment, developers will need access
 7. Test translation, semantic scoring, authentication, and history features.
 8. Deploy the backend to Cloud Run and publish the frontend through GitHub Pages when ready.
 
-> Do not commit API keys, credentials, service-account key files, tokens, or other secrets to GitHub.
-
 ## API Endpoints
 
 | Endpoint | Method | Description |
@@ -163,17 +155,13 @@ The project test plan covers areas including:
 - User-history isolation.
 - Navigation, responsiveness, and browser behavior.
 
-Test execution results should be recorded separately from the test plan. Passing tests and known defects should be documented based on actual execution rather than assumed.
-
 ## Project Documentation
-
-Additional project documents can be added to or linked from the repository as they are finalized:
 
 - Project Plan
 - Software Requirements Specification (SRS)
 - Software Design Description (SDD)
 - Final Report
-- Test Plan / Test Results
+- Test Plan / Results
 - Prototype and final presentation materials
 
 ## Team
@@ -181,7 +169,7 @@ Additional project documents can be added to or linked from the repository as th
 | Team Member | Role / Contributions |
 |---|---|
 | Nathan Lathrop | Team leader, documentation, testing, and website development |
-| Coy Korak | Lead developer, AI/software development, and website development |
+| Coy Korak | Lead developer, AI/software development |
 
 ## Project Website
 
