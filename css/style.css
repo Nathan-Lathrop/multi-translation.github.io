@@ -635,3 +635,22 @@ button:focus-visible {
         transition: none !important;
     }
 }
+/* Prevent View buttons in translation history from wrapping */
+.history-table th:last-child,
+.history-table td:last-child {
+    white-space: nowrap;
+    width: 1%;
+    text-align: center;
+}
+
+.history-table td:last-child button,
+.history-table td:last-child a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    min-width: 75px;
+    width: auto;
+    flex-shrink: 0;
+    padding: 8px 16px;
+}
