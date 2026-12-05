@@ -262,7 +262,7 @@ form.onsubmit = async (event) => {
             result = JSON.parse(responseText);
         } catch {
             throw new Error(
-                `The backend returned an invalid response: ${responseText}`
+                "The backend returned an invalid response. Check the backend logs for details."
             );
         }
 
@@ -289,8 +289,9 @@ form.onsubmit = async (event) => {
         console.error("Translation request failed:", error);
         alert(
             "The translation request failed.\n\n" +
-            error.message +
-            "\n\nCheck your Cloud Run URL and backend logs."
+            (error instanceof TypeError
+                ? "Unable to connect to the translation service. Check your internet connection."
+                : error.message)
         );
     } finally {
         if (submitButton) {
