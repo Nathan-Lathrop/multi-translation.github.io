@@ -1,114 +1,240 @@
+
 <!DOCTYPE html>
 <!--AI 7993/W01-->
 
 <html lang="en-US">
 
 <head>
-	<meta charset="UTF-8">
-	<title>Indy-2 Multi-Translate</title>
-	<link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-	<style>
-        .page-navigation {
-            text-align: center;
-            margin: 20px 0;
-        }
+    <title>Indy-2 | About the Project</title>
 
-        .page-navigation a {
-            margin: 0 12px;
-        }
-
-        .panel {
-            margin: 30px auto;
-            max-width: 1000px;
-        }
-
-        .links, .external {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 15px;
-            margin: 15px 0;
-        }
-
-        .links a, .external a {
-            padding: 12px 16px;
-            border: 1px solid #ccc;
-            border-radius: 6px;
-            text-decoration: none;
-        }
-
-        .links small {
-            display: block;
-            margin-top: 5px;
-        }
-
-        iframe {
-            max-width: 100%;
-        }
-    </style>
-	
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-	<nav class="page-navigation">
-        <a href="index.html">Home</a>
-        <a href="history.html">History</a>
-        <a href="about.html">About</a>
-    </nav>
-	
-	<h1>Indy-2 Multi-Translate</h1>
-	<h2>AI 7993 - Section W01 - Fall 2026</h2>
-	<a href="https://github.com/Nathan-Lathrop/multi-translation.github.io" target="_blank" rel="noopener noreferrer"><h3><i>Indy-2 Multi-Translate Github</i></h3></a>
-	
-	<h3>Project Team</h3>
-	<table class="center">
-  	  <tr>
-   		<th>Roles</th>
-		<th>Name</th>
-		<th>Image</th>
-		<th>Role</th>
-		<th>Contact Information</th>
-	  </tr>
-	  <tr>
-		<td>Team Leader</td>
-		<td>Nathan Lathrop</td>
-		<td><img src="Images/NathanPicture.png" style="max-width:64px;max-height:64px"></td> 
-		<td>Website Developer, Testing, Documentation</td>
-		<td>470-553-7377</td>
-	   </tr>
-	   <tr>
-		<td>Team Member</td>
-		<td>Coy Korak</td>
-		<td><img src="Images/CoyPicture.png" style="max-width:64px;max-height:64px"></td>
-		<td>AI/Software Development, Database</td>
-	  	<td>Need his number</td>
-	   </tr>
-	   <tr>
-	</table>
-	
-	<h3>Final Presentation Video</h3>
-	<a href="#" target="_blank" rel="noopener noreferrer"><i>Link to Presentation Video</i></a>
-	
-	<h3>Final Project Report</h3>
-	<iframe src="#" width="75%" height="1000px"></iframe>
 
-  <section class="panel">
-        <h2>Project Resources</h2>
-        <div class="links">
-          <!-- Place the final PDF documents in a folder named documents. -->
-          <a href="documents/Project_Plan.pdf" target="_blank" rel="noopener noreferrer">Project Plan<small>PDF document</small></a>
-          <a href="documents/SRS.pdf" target="_blank" rel="noopener noreferrer">Requirements (SRS)<small>PDF document</small></a>
-          <a href="documents/SDD.pdf" target="_blank" rel="noopener noreferrer">Design (SDD)<small>PDF document</small></a>
-          <a href="documents/UAT.xlsx" target="_blank" rel="noopener noreferrer">UAT Document<small>Excel workbook</small></a>
+    <!-- Website Header -->
+    <header class="site-header">
+
+        <div class="brand">
+            <div class="brand-name">Indy-2</div>
+            <div class="brand-subtitle">Multi-Translation Analysis</div>
         </div>
-        <div class="external">
-          <!-- Replace with the exact project repository URL. -->
-          <a href="https://github.com/nathan-lathrop" target="_blank" rel="noopener noreferrer">Project GitHub</a>
-          <!-- Replace # with the final public YouTube presentation URL. -->
-          <a href="#" target="_blank" rel="noopener noreferrer">Final Presentation Video</a>
-        </div>
-      </section>
-	
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="history.html">History</a>
+            <a class="active" href="about.html">About</a>
+            <a href="login.html" id="accountNavLink">Sign In</a>
+        </nav>
+
+    </header>
+
+    <main class="page-container">
+
+        <section class="history-card">
+
+            <!-- Project Information -->
+            <div class="results-header">
+                <div>
+                    <span class="eyebrow">AI 7993 Capstone | Fall 2026</span>
+                    <h1>Indy-2 Multi-Translate</h1>
+                    <p>
+                        A multi-language translation and semantic similarity
+                        analysis platform.
+                    </p>
+                </div>
+            </div>
+
+            <!-- GitHub Repository -->
+            <div class="prototype-note">
+                <strong>Project GitHub Repository:</strong>
+                <a href="https://github.com/Nathan-Lathrop/multi-translation.github.io"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Indy-2 Multi-Translate GitHub
+                </a>
+            </div>
+
+            <!-- Project Team -->
+            <section>
+                <span class="eyebrow">Project Team</span>
+                <h2>Team Members</h2>
+
+                <div class="history-table-wrapper">
+                    <table class="history-table">
+
+                        <thead>
+                            <tr>
+                                <th>Role</th>
+                                <th>Name</th>
+                                <th>Picture</th>
+                                <th>Responsibilities</th>
+                                <th>Contact Information</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Team Leader</td>
+                                <td>Nathan Lathrop</td>
+                                <td>
+                                    <img
+                                        src="Images/NathanPicture.png"
+                                        alt="Nathan Lathrop"
+                                        style="width:64px;height:64px;object-fit:cover;border-radius:50%;">
+                                </td>
+                                <td>Website Development, Testing, Documentation</td>
+                                <td>470-553-7377</td>
+                            </tr>
+
+                            <tr>
+                                <td>Team Member</td>
+                                <td>Coy Korak</td>
+                                <td>
+                                    <img
+                                        src="Images/CoyPicture.png"
+                                        alt="Coy Korak"
+                                        style="width:64px;height:64px;object-fit:cover;border-radius:50%;">
+                                </td>
+                                <td>AI/Software Development, Database</td>
+                                <td>Not provided</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+                </div>
+            </section>
+
+            <!-- Final Presentation -->
+            <section>
+                <span class="eyebrow">Project Demonstration</span>
+                <h2>Final Presentation Video</h2>
+
+                <div class="prototype-note">
+                    The final presentation will include an overview of the
+                    project, its development process, system architecture,
+                    and a demonstration of the completed application.
+                </div>
+
+                <a class="secondary-button"
+                   href="#"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Final Presentation Video
+                </a>
+            </section>
+
+            <!-- Final Project Report -->
+            <section>
+                <span class="eyebrow">Project Documentation</span>
+                <h2>Final Project Report</h2>
+
+                <p>
+                    The final report documents the project's requirements,
+                    analysis, design, development, testing, and implementation.
+                </p>
+
+                <a class="secondary-button"
+                   href="documents/Final_Report.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Final Project Report (PDF)
+                </a>
+
+                <iframe
+                    src="documents/Final_Report.pdf"
+                    width="100%"
+                    height="800"
+                    title="Indy-2 Final Project Report"
+                    style="border:1px solid #ddd;border-radius:8px;">
+                </iframe>
+            </section>
+
+            <!-- Project Resources -->
+            <section>
+                <span class="eyebrow">Additional Materials</span>
+                <h2>Project Resources</h2>
+
+                <div class="history-table-wrapper">
+                    <table class="history-table">
+
+                        <thead>
+                            <tr>
+                                <th>Document</th>
+                                <th>Description</th>
+                                <th>Access</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Project Plan</td>
+                                <td>Project scope, schedule, milestones, and responsibilities</td>
+                                <td>
+                                    <a href="documents/Project_Plan.pdf"
+                                       target="_blank"
+                                       rel="noopener noreferrer">
+                                        View PDF
+                                    </a>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>Software Requirements Specification (SRS)</td>
+                                <td>Functional and nonfunctional system requirements</td>
+                                <td>
+                                    <a href="documents/SRS.pdf"
+                                       target="_blank"
+                                       rel="noopener noreferrer">
+                                        View PDF
+                                    </a>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>Software Design Description (SDD)</td>
+                                <td>System architecture and software design</td>
+                                <td>
+                                    <a href="documents/SDD.pdf"
+                                       target="_blank"
+                                       rel="noopener noreferrer">
+                                        View PDF
+                                    </a>
+                                </td>
+                            </tr>
+
+                            <tr>
+                                <td>User Acceptance Testing (UAT)</td>
+                                <td>Testing scenarios and execution results</td>
+                                <td>
+                                    <a href="documents/UAT.xlsx"
+                                       target="_blank"
+                                       rel="noopener noreferrer">
+                                        View Workbook
+                                    </a>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+                </div>
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- Website Footer -->
+    <footer class="site-footer">
+        <span>Indy-2 — AI 7993 Capstone</span>
+        <span>Multi-Translation Analysis</span>
+    </footer>
+
+    <script type="module" src="js/nav.js"></script>
+
 </body>
-
 </html>
