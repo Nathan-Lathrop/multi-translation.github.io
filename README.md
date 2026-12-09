@@ -162,7 +162,7 @@ The project test plan covers areas including:
 - Software Design Description (SDD)
 - Final Report
 - Test Plan / Results
-- Prototype and final presentation materials
+- Final presentation materials
 
 ## Team
 
